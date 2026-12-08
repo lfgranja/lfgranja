@@ -19,12 +19,12 @@ A MDMV é o laboratório onde esse método vira produto. A maior parte do trabal
 - **[Aroeira CE](https://github.com/MDMV-Laboratorio-de-Solucoes-Digitais/aroeira-CE)** - template de monólito modular multiplataforma: Rust, Axum, Tauri v2 e Svelte 5.
 - **[mdreader](https://github.com/lfgranja/mdreader)** - leitor de Markdown para Android que funciona offline, pensado para leitura em voz alta ao dirigir. Rust, Tauri v2 e Svelte 5.
 - **[Saberes e Sabores](https://github.com/lfgranja/saberes-e-sabores)** - livro de receitas históricas para educação, do ensino fundamental ao superior.
-- **[Insurgência](https://github.com/lfgranja/insurgencia)** - framework aberto para criar jogos MOBA, com Godot e Rust.
+- **[Insurgência](https://github.com/lfgranja/insurgencia)** - framework aberto para criar jogos MOBA, com Bevy e Rust.
 - **[rclone-desktop-integration](https://github.com/lfgranja/rclone-desktop-integration)** - cliente desktop que dá ao rclone a experiência integrada de um aplicativo de nuvem nativo.
 
 ## Ferramentas
 
-Rust · Axum · SQLx · PostgreSQL · Svelte 5 · Tauri v2 · Godot
+Rust · Axum · SQLx · PostgreSQL · Svelte 5 · Tauri v2 · Bevy
 
 ## Contato
 
